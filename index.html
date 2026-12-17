@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ohm's Law Simulator</title>
+  <!-- CSS_PLACEHOLDER -->
+</head>
+<body>
+
+<div class="card">
+  <h2>Ohm's Law Simulator</h2>
+
+  <!-- Responsive SVG Circuit Diagram -->
+  <div class="svg-container">
+    <svg viewBox="0 0 360 180" preserveAspectRatio="xMidYMid meet">
+      <rect x="60" y="35" width="240" height="110" rx="8" fill="none" stroke="#94a3b8" stroke-width="4" />
+      <rect id="current-flow" x="60" y="35" width="240" height="110" rx="8" fill="none" 
+            stroke="#3b82f6" stroke-width="4" stroke-dasharray="8 16" />
+
+      <!-- Battery Symbol -->
+      <rect x="45" y="70" width="30" height="40" fill="#f8fafc" />
+      <line x1="42" y1="82" x2="78" y2="82" stroke="#0f172a" stroke-width="4" />
+      <line x1="50" y1="98" x2="70" y2="98" stroke="#0f172a" stroke-width="4" />
+      <text x="15" y="95" font-size="14" font-weight="bold" fill="#0f172a">V</text>
+
+      <!-- Resistor Zig-Zag -->
+      <rect x="285" y="60" width="30" height="60" fill="#f8fafc" />
+      <polyline points="300,60 290,68 310,78 290,88 310,98 290,108 300,116" 
+                fill="none" stroke="#dc2626" stroke-width="3" stroke-linejoin="round" />
+      <text x="322" y="95" font-size="14" font-weight="bold" fill="#dc2626">R</text>
+    </svg>
+  </div>
+
+  <!-- Interactive Sliders -->
+  <div class="control">
+    <label for="voltage">Voltage (V) <span id="v-val">12 V</span></label>
+    <input type="range" id="voltage" min="1" max="24" step="1" value="12">
+  </div>
+
+  <div class="control">
+    <label for="resistance">Resistance (R) <span id="r-val">6 Ω</span></label>
+    <input type="range" id="resistance" min="1" max="20" step="1" value="6">
+  </div>
+
+  <!-- Live Output -->
+  <div class="readout">
+    <div>
+      <span>Current (I = V ÷ R)</span>
+      <strong id="i-val">2.00 A</strong>
+    </div>
+    <div>
+      <span>Power (P = V × I)</span>
+      <strong id="p-val">24.0 W</strong>
+    </div>
+  </div>
+</div>
+
+<!-- JS_PLACEHOLDER -->
+</body>
+</html>
